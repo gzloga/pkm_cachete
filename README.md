@@ -1,5 +1,7 @@
 # Pokémon Cachete
 
+![Pokémon Edición Cachete](img/portada.jpg)
+
 Minijuego web autocontenido estilo Pokémon Rojo Fuego (GBA), optimizado para móvil y PC.
 
 ## Qué hay que subir a GitHub Pages
@@ -10,7 +12,7 @@ Sube todo el contenido de esta carpeta manteniendo exactamente la estructura y l
 - `.nojekyll`
 - `.gitignore`
 - `README.md`
-- `img/` (con los 12 archivos `.png` tal cual están)
+- `img/` (con los 12 sprites `.png` y `portada.jpg` — 13 imágenes en total)
 
 ## Cómo publicarlo en GitHub Pages
 
